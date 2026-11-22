@@ -78,7 +78,7 @@
       {%- if L.give2Url %}<li><a href="{{ L.give2Url }}">{{ L.give2 }}</a></li>{% endif %}
     </ul></div>
   </div>
-  <small>© {{ build.year }} {{ L.siteFull }}　{{ L.rights }}</small>
+  <small>© {{ build.year }} {{ L.siteFull }}　{{ L.rights }}<br>{{ L.madeShort }}<a href="{{ L.prefix }}/about/#made">{{ L.madeLink }}</a></small>
 </div></footer>
 {%- if lang == 'zh' %}
 <script>if (!(navigator.languages || [navigator.language]).some((l) => /^zh/i.test(l))) document.querySelector('.banner').hidden = false;</script>

@@ -10,6 +10,11 @@
   {%- endfor %}
   <p>{{ L.nameOrigin }}</p>
   <blockquote class="verse">{{ L.verse }}<cite>{{ L.verseRef }}</cite></blockquote>
+  <h2 class="h3" id="made">{{ L.madeTitle }}</h2>
+  <blockquote class="verse">{{ L.madeVerse }}<cite>{{ L.madeVerseRef }}</cite></blockquote>
+  {%- for p in L.made %}
+  <p>{{ p }}</p>
+  {%- endfor %}
   <h2 class="h3">{{ L.contactTitle }}</h2>
   <ul class="plain">
     <li><a class="link" href="{{ t.youtube }}">{{ L.channel }}</a></li>
