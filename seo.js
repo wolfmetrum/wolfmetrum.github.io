@@ -47,7 +47,7 @@ export function homeLd(t, L) {
       {
         '@type': 'MusicGroup', '@id': `${t.url}/#group`, name: t.zh.site, alternateName: t.en.site, url: `${t.url}/`,
         logo: `${t.url}/assets/images/wolfmetrum-logo-512.png`, image: `${t.url}/assets/images/wolfmetrum-logo-512.png`,
-        genre: ['Christian music', 'Hymns'], sameAs: [t.youtube], member: { '@type': 'Person', name: 'Aegisulf' },
+        genre: ['Christian music', 'Hymns'], sameAs: [t.youtube, t.spotify], member: { '@type': 'Person', name: 'Aegisulf' },
       },
       { '@type': 'WebSite', '@id': `${t.url}/#site`, url: `${t.url}/`, name: L.siteFull, inLanguage: L.htmlLang, publisher: { '@id': `${t.url}/#group` } },
     ],

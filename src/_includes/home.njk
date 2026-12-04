@@ -19,6 +19,7 @@
       <div class="release__actions">
         <a class="btn" href="{{ L.prefix }}/songs/{{ latest.slug }}/?play">{{ ICON_PLAY | safe }}{{ L.play }}</a>
         {%- if latest.sheet_music %}<a class="link" href="{{ latest.sheet_music }}">{{ L.download }}</a>{% endif %}
+        {%- if latest.spotify %}<a class="link" href="{{ latest.spotify }}">{{ L.listenSpotify }}</a>{% endif %}
       </div>
     </div>
   </div>
@@ -26,7 +27,7 @@
 </div></section>
 
 <section class="sec sec--well" aria-labelledby="h-orig"><div class="container">
-  <div class="sec__head"><h2 class="h2" id="h-orig">{{ L.originals }}</h2><p>{{ L.originalsLead }}</p></div>
+  <div class="sec__head"><h2 class="h2" id="h-orig">{{ L.originals }}</h2><p>{{ L.originalsLead }}<br><a class="link" href="{{ t.spotify }}">{{ L.listenSpotify }}</a></p></div>
   <ul class="rail" tabindex="0" aria-label="{{ L.originalsAria }}">
   {%- for w in works | byKind('original') %}{% include "card.njk" %}{% endfor %}
   </ul>

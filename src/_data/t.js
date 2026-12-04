@@ -68,7 +68,7 @@ const zh = {
   bio: [
     '自幼信主，在教會司琴近三十年。原為軟體工程師，後轉而專事音樂創作。創作以電子音樂為主，亦跨界寫作基督教詩歌；未來也將嘗試融合兩者，為詩歌尋找新的聲音。',
   ],
-  contactTitle: '聯絡', channel: 'YouTube 頻道',
+  contactTitle: '聯絡', channel: 'YouTube 頻道', spotify: 'Spotify', listenSpotify: '在 Spotify 收聽',
   copyright: '原創曲目與樂譜版權屬狼的格律所有；其他詩歌之版權屬原權利人所有。',
   // service
   serviceTitle: '服事需求',
@@ -151,7 +151,7 @@ const en = {
   bio: [
     'A believer since childhood and a church pianist for nearly thirty years; once a software engineer, now devoted to music. The work is chiefly electronic, crossing over into Christian song, and future pieces may join the two.',
   ],
-  contactTitle: 'Contact', channel: 'YouTube channel',
+  contactTitle: 'Contact', channel: 'YouTube channel', spotify: 'Spotify', listenSpotify: 'Listen on Spotify',
   copyright: 'Original works and sheet music © Wolf Metrum. Other songs remain the property of their rights holders.',
   serviceTitle: 'Requests',
   serviceSteps: 'How it works', serviceStep1: 'Fill in the request form with the title, its source and the occasion.', serviceStep2: 'A reply will come by email.',
@@ -187,5 +187,6 @@ export default {
   url: 'https://wolfmetrum.aegisulf.com',
   email: 'wolfmetrum@outlook.com',
   youtube: 'https://www.youtube.com/@WolfMetrumRs',
+  spotify: 'https://open.spotify.com/artist/0W05Al95SbkhQUDIT2NWam',
   formUrl: 'https://forms.gle/7NE9jibhk5SJ2fJo7',
 };
