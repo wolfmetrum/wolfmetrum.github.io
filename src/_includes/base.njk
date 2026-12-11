@@ -9,11 +9,11 @@
 <title>{{ pageTitle | clean }}</title>
 <meta name="description" content="{{ pageDesc | clean }}">
 {%- if noindex %}
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, follow">
 {%- else %}
 <link rel="canonical" href="{{ t.url }}{{ page.url }}">
 {%- endif %}
-{%- if not altLink %}
+{%- if not altLink and not noindex %}
 <link rel="alternate" hreflang="{{ t.zh.htmlLang }}" href="{{ t.url }}{{ (alt if lang == 'en' else page.url) }}">
 <link rel="alternate" hreflang="en" href="{{ t.url }}{{ (page.url if lang == 'en' else alt) }}">
 <link rel="alternate" hreflang="x-default" href="{{ t.url }}{{ (alt if lang == 'en' else page.url) }}">

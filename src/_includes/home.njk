@@ -2,7 +2,10 @@
 {%- set ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4"/></svg>' %}
 <main id="main">
 <section class="hero" aria-label="{{ L.latestAria }}"><div class="container">
-  <h1 class="visually-hidden">{{ L.homeH1 }}</h1>
+  <header class="hero__intro">
+    <h1>{{ L.homeH1 }}</h1>
+    <p>{{ L.homeIntro }}</p>
+  </header>
   <div class="release">
     <a class="cover" href="{{ L.prefix }}/songs/{{ latest.slug }}/" aria-label="{{ L.play }} {{ latest.title if lang == 'zh' else latest.title_en }}">
       <img src="{{ lv | thumb }}" width="1280" height="720" alt="" fetchpriority="high">

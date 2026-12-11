@@ -38,6 +38,7 @@ export function songDescription(w, L) {
 }
 
 const iso = (s) => `PT${Math.floor(s / 60)}M${s % 60}S`;
+const isoDate = (d) => (d && !String(d).includes('T') ? `${d}T00:00:00+08:00` : d);
 const thumb = (v) => `https://i.ytimg.com/vi/${v.youtube_id}/${v.thumb === 'hq' ? 'hqdefault' : 'maxresdefault'}.jpg`;
 
 export function homeLd(t, L) {
@@ -79,7 +80,7 @@ export function songLd(w, t, L, url) {
       ...w.versions.map((v) => ({
         '@type': 'VideoObject', '@id': `${page}#${v.youtube_id}`,
         name: `${name}${L.paren[0]}${versionLabel(v, L)}${L.paren[1]}`, description: desc,
-        thumbnailUrl: thumb(v), uploadDate: v.date, duration: iso(v.seconds),
+        thumbnailUrl: thumb(v), uploadDate: isoDate(v.date), duration: iso(v.seconds),
         embedUrl: `https://www.youtube.com/embed/${v.youtube_id}`, url: `https://www.youtube.com/watch?v=${v.youtube_id}`,
         publisher: group,
       })),
