@@ -6,6 +6,16 @@ const KIND = ['original', 'hymn', 'contemporary'];
 const VTYPE = ['vocal', 'piano'];
 const KEY = /^[A-G][b#]?m?$/;
 
+// Check occasionPages.yml; drafts are dropped from the published build, so their pages and links appear only in npm start.
+function loadOccasionPages(pages, occasions) {
+  for (const [id, p] of Object.entries(pages)) {
+    if (!occasions.includes(id)) throw new Error(`occasionPages.yml: unknown occasion ${id}`);
+    for (const f of ['ref', 'ref_en', 'verse', 'verse_en', 'text', 'text_en']) if (!p[f]) throw new Error(`occasionPages.yml ${id}: missing ${f}`);
+    if (!p.reviewed && process.env.ELEVENTY_RUN_MODE !== 'serve') delete pages[id];
+  }
+  return pages;
+}
+
 // Parse works.yml and refuse to build on data mistakes (bad key, duplicate slug or video, missing field).
 function loadWorks(works, occasions) {
   const seen = new Set(), vids = new Set();
@@ -36,6 +46,7 @@ function loadWorks(works, occasions) {
 export default function (eleventyConfig) {
   eleventyConfig.addDataExtension('yml', (contents, filePath) => {
     const data = yaml.load(contents);
+    if (filePath.endsWith('occasionPages.yml')) return loadOccasionPages(data, [...t.seasons, ...t.uses]);
     return filePath.endsWith('works.yml') ? loadWorks(data, [...t.seasons, ...t.uses]) : data;
   });
 
@@ -71,6 +82,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter('latestDate', (w) => w.versions.map((v) => v.date).sort().at(-1));
   eleventyConfig.addFilter('byKind', (works, kind) => works.filter((w) => w.kind === kind));
   eleventyConfig.addFilter('withSheet', (works) => works.filter((w) => w.sheet_music));
+  eleventyConfig.addFilter('withOccasion', (works, o) => works.filter((w) => w.occasions.includes(o)));
   // Originals list the other originals; other songs list those sharing the most seasons/services, else the same kind
   eleventyConfig.addFilter('related', (works, w) => {
     const others = works.filter((x) => x.slug !== w.slug);

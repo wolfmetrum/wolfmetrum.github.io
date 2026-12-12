@@ -1,0 +1,83 @@
+# One page per season or service: /occasions/<id>/ and /en/occasions/<id>/.
+# Only occasions with at least three works get an entry, so no page is a thin list.
+# Drafts (reviewed: false) show only in local preview (npm start); set reviewed: true once the site owner approves.
+praise:
+  ref: "詩篇 150:6"
+  ref_en: "Psalm 150:6"
+  verse: "凡有氣息的都要讚美耶和華！你們要讚美耶和華！"
+  verse_en: "Let every thing that hath breath praise the LORD. Praise ye the LORD."
+  text: "敬拜始於讚美。此處收錄合用於聚會開始與敬拜讚美的詩歌，司琴與敬拜團可依調性擇選。"
+  text_en: "Worship begins with praise. These songs serve the opening of a service and times of praise; pianists and worship teams may choose by key."
+  reviewed: true
+christmas:
+  ref: "以賽亞書 9:6"
+  ref_en: "Isaiah 9:6"
+  verse: "因有一嬰孩為我們而生；有一子賜給我們。政權必擔在他的肩頭上；他名稱為奇妙、策士、全能的神、永在的父、和平的君。"
+  verse_en: "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
+  text: "記念道成肉身，基督降生於伯利恆。此處收錄合用於聖誕崇拜與報佳音的詩歌。"
+  text_en: "Remembering the Word made flesh, Christ born in Bethlehem. Songs for Christmas services and carolling."
+  reviewed: true
+comfort:
+  ref: "馬太福音 11:28"
+  ref_en: "Matthew 11:28"
+  verse: "凡勞苦擔重擔的人可以到我這裡來，我就使你們得安息。"
+  verse_en: "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+  text: "在患難與憂傷之中，主應許使勞苦的人得安息。此處收錄帶來安慰與盼望的詩歌，合用於探訪、關懷與個人靈修。"
+  text_en: "In trouble and sorrow, the Lord promises rest to the weary. Songs of comfort and hope, for visitation, pastoral care and private devotion."
+  reviewed: true
+prayer:
+  ref: "詩篇 19:14"
+  ref_en: "Psalm 19:14"
+  verse: "耶和華─我的磐石，我的救贖主啊，願我口中的言語、心裡的意念在你面前蒙悅納。"
+  verse_en: "Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer."
+  text: "安靜在神面前，默想祂的話語。此處收錄合用於禱告會、聚會前預備與默想的詩歌。"
+  text_en: "Be still before God and meditate on his word. Songs for prayer meetings, preparation before a service, and quiet meditation."
+  reviewed: true
+thanksgiving:
+  ref: "詩篇 136:1"
+  ref_en: "Psalm 136:1"
+  verse: "你們要稱謝耶和華，因他本為善；他的慈愛永遠長存。"
+  verse_en: "O give thanks unto the LORD; for he is good: for his mercy endureth for ever."
+  text: "數算主一年的恩典，以詩歌獻上感謝。此處收錄合用於感恩節崇拜與感恩見證的詩歌。"
+  text_en: "Counting the year's mercies, we give thanks in song. Songs for Thanksgiving services and testimonies of gratitude."
+  reviewed: true
+communion:
+  ref: "哥林多前書 11:26"
+  ref_en: "1 Corinthians 11:26"
+  verse: "你們每逢吃這餅，喝這杯，是表明主的死，直等到他來。"
+  verse_en: "For as often as ye eat this bread, and drink this cup, ye do shew the Lord's death till he come."
+  text: "擘餅記念主，直等到祂來。此處收錄合用於聖餐禮拜的詩歌，可於分餅、分杯時伴奏。"
+  text_en: "We break bread in remembrance of the Lord, till he come. Songs for the Lord's Supper, to accompany the bread and the cup."
+  reviewed: true
+goodfriday:
+  ref: "以賽亞書 53:5"
+  ref_en: "Isaiah 53:5"
+  verse: "哪知他為我們的過犯受害，為我們的罪孽壓傷。因他受的刑罰，我們得平安；因他受的鞭傷，我們得醫治。"
+  verse_en: "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
+  text: "默想基督為我們受苦、受死。此處收錄合用於受難節崇拜與受難週的詩歌。"
+  text_en: "We meditate on Christ who suffered and died for us. Songs for Good Friday and Holy Week."
+  reviewed: true
+offering:
+  ref: "哥林多後書 9:7"
+  ref_en: "2 Corinthians 9:7"
+  verse: "各人要隨本心所酌定的，不要作難，不要勉強，因為捐得樂意的人是神所喜愛的。"
+  verse_en: "Every man according as he purposeth in his heart, so let him give; not grudgingly, or of necessity: for God loveth a cheerful giver."
+  text: "奉獻是敬拜的一部分，出於樂意的心。此處收錄合用於奉獻時段的詩歌。"
+  text_en: "Giving is part of worship, offered from a willing heart. Songs for the offering."
+  reviewed: true
+newyear:
+  ref: "耶利米哀歌 3:22–23"
+  ref_en: "Lamentations 3:22–23"
+  verse: "我們不至消滅，是出於耶和華諸般的慈愛；是因他的憐憫不至斷絕。每早晨，這都是新的；你的誠實極其廣大！"
+  verse_en: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
+  text: "辭舊迎新之際，記念主的慈愛每早晨都是新的。此處收錄合用於跨年與新年聚會的詩歌。"
+  text_en: "At the turn of the year, we remember that his mercies are new every morning. Songs for watchnight and New Year services."
+  reviewed: true
+memorial:
+  ref: "約翰福音 11:25（節錄）"
+  ref_en: "John 11:25 (excerpt)"
+  verse: "復活在我，生命也在我。信我的人雖然死了，也必復活。"
+  verse_en: "I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live."
+  text: "在離別之中，仰望復活的盼望。此處收錄合用於追思禮拜與安息禮拜的詩歌。"
+  text_en: "In parting, we look to the hope of the resurrection. Songs for memorial and funeral services."
+  reviewed: true

@@ -1,0 +1,21 @@
+{%- set p = occasionPages[o] %}{% set occ = L.occasions[o] %}
+<main id="main"><div class="container page">
+  <nav aria-label="{{ L.home }}"><ol class="crumbs"><li><a href="{{ L.prefix }}/">{{ L.home }}</a></li><li><a href="{{ L.prefix }}/#year">{{ L.nav.year }}</a></li><li aria-current="page">{{ occ.name }}</li></ol></nav>
+  <h1 class="h1">{{ title }}</h1>
+  {%- if occ.when %}<p class="lead">{{ occ.when }}</p>{% endif %}
+  <section class="sec prose" style="padding-top: 0"><div><div>
+    {%- if not p.reviewed %}<p><span class="fill">{{ L.draft }}</span></p>{% endif %}
+    <blockquote class="verse">{{ p.verse if lang == 'zh' else p.verse_en }}<cite>{{ p.ref if lang == 'zh' else (p.ref_en + ' (KJV)') }}</cite></blockquote>
+    <p>{{ p.text if lang == 'zh' else p.text_en }}</p>
+  </div></div></section>
+  <ul class="sheets">
+  {%- for w in works | withOccasion(o) %}
+    <li>
+      <a class="cover sheets__thumb" href="{{ L.prefix }}/songs/{{ w.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ w.versions[0] | thumb }}" width="1280" height="720" alt="" loading="lazy"></a>
+      <h2 class="h3"><a href="{{ L.prefix }}/songs/{{ w.slug }}/">{{ w.title if lang == 'zh' else w.title_en }}</a><span class="en" lang="{{ 'en' if lang == 'zh' else 'zh-TW' }}">{{ w.title_en if lang == 'zh' else w.title }}</span></h2>
+      <span class="key">{% for k in w.keys %}{{ k | keyName(L) }}{% if not loop.last %}{{ L.comma }}{% endif %}{% endfor %}</span>
+      <span class="work__meta">{% for v in w.versions %}{{ v | versionLabel(L) }}{% if not loop.last %}{{ L.comma }}{% endif %}{% endfor %}</span>
+    </li>
+  {%- endfor %}
+  </ul>
+</div></main>

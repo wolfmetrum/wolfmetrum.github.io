@@ -49,6 +49,7 @@ const zh = {
   parts: { verse: '主歌', verse1: '主歌一', verse2: '主歌二', chorus: '副歌', chorus1: '副歌（第一詞）', chorus2: '副歌（第二詞）', bridge: '橋段' },
   relatedOriginal: '狼的格律的其他原創曲目', relatedOther: '其他詩歌', relatedOccasion: '適合相同聚會的詩歌', sheetCell: '附樂譜',
   // sheets
+  occTitle: '{name}詩歌與鋼琴伴奏', occDesc: '{name}合用之詩歌與鋼琴伴奏，共 {n} 首，各曲皆標示調性。',
   sheetsTitle: '原創樂譜', sheetsLead: '狼的格律原創曲目之樂譜，供教會聚會使用。', sheetsMeta: '樂譜下載',
   // about
   aboutTitle: '關於狼的格律',
@@ -134,6 +135,7 @@ const en = {
   lyrics: 'Lyrics (Chinese)', devotion: 'Scripture and reflection', draft: 'draft',
   parts: { verse: 'Verse', verse1: 'Verse 1', verse2: 'Verse 2', chorus: 'Chorus', chorus1: 'Chorus (first words)', chorus2: 'Chorus (second words)', bridge: 'Bridge' },
   relatedOriginal: 'More original works by Wolf Metrum', relatedOther: 'More songs', relatedOccasion: 'Songs for the same occasions', sheetCell: 'Sheet music',
+  occTitle: '{name} Hymns and Piano Accompaniment', occDesc: '{n} hymns and piano accompaniments for {name}, each with its key.',
   sheetsTitle: 'Sheet music', sheetsLead: 'Scores of the Wolf Metrum originals, in Chinese, for use in worship.', sheetsMeta: 'Sheet music',
   aboutTitle: 'About Wolf Metrum',
   about: [
