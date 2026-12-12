@@ -62,8 +62,9 @@
 .hero { padding-block: var(--space-xl) var(--space-xl); }
 .hero__intro { margin-bottom: var(--space-lg); padding-bottom: var(--space-md); border-bottom: 1px solid var(--color-rule); }
 .hero__intro h1 { font-size: clamp(var(--text-xl), 2.4vw, var(--text-2xl)); font-weight: 600; line-height: 1.25; }
-.hero__intro p { margin-top: var(--space-xs); color: var(--color-ink-2); font-size: var(--text-sm); max-width: 56ch; }
-.hero__intro p:lang(zh-TW) { max-width: 38em; }
+.hero__intro p { margin-top: var(--space-xs); color: var(--color-ink-2); font-size: var(--text-sm); max-width: none; text-wrap: balance; }
+.hero__intro p:lang(zh-TW) { word-break: keep-all; overflow-wrap: anywhere; }
+.hero__intro h1:lang(zh-TW) { word-break: keep-all; overflow-wrap: anywhere; }
 .release { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: var(--gap-columns); align-items: start; }
 .cover { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: var(--radius-card); overflow: hidden; background: var(--color-paper-2); }
 .cover img { width: 100%; height: 100%; object-fit: cover; outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
