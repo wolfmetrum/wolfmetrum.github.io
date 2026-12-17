@@ -1,0 +1,10 @@
+{
+  "name": "wolfmetrum",
+  "account_id": "c71e35f5a2897ee7eeb5609b97c05639",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "_site",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "wolfmetrum.aegisulf.com", "custom_domain": true }]
+}

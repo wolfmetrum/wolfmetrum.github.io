@@ -8,14 +8,10 @@ on:
 permissions:
   contents: write
   pull-requests: write
-  pages: write
-  id-token: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    outputs:
-      published: ${{ steps.publish.outputs.published }}
     steps:
       - uses: actions/checkout@v7
 
@@ -43,7 +39,6 @@ jobs:
 
       # Everything read cleanly and every new work has seasons: publish without waiting for review.
       - name: Commit straight to main
-        id: publish
         if: steps.sync.outputs.direct == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -51,8 +46,7 @@ jobs:
           git add src/_data/works.yml
           { echo "Sync new YouTube videos into works.yml"; echo; cat "${{ runner.temp }}/pr_body.md"; } > "${{ runner.temp }}/msg.txt"
           git commit -F "${{ runner.temp }}/msg.txt"
-          git push origin HEAD:main
-          echo "published=true" >> "$GITHUB_OUTPUT"
+          git push origin HEAD:main # Cloudflare Workers Builds deploys every push to main
 
       # Something needs a person: skipped videos, doubtful fields or a work without seasons.
       - name: Open pull request
@@ -64,9 +58,3 @@ jobs:
           body-path: ${{ runner.temp }}/pr_body.md
           commit-message: "Sync new YouTube videos into works.yml"
           add-paths: src/_data/works.yml
-
-  # A push made with the workflow token does not start other workflows, so deploy is called here.
-  deploy:
-    needs: sync
-    if: needs.sync.outputs.published == 'true'
-    uses: ./.github/workflows/deploy.yml
