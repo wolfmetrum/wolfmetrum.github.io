@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Until release: kept out of search results. -->
+<meta name="robots" content="noindex">
+<title>話語之燈 LychnWord｜離線聖經</title>
+<meta name="description" content="話語之燈是離線的聖經閱讀 App：輸入出處即達經文，版面如紙本，並有朗讀、讀經計畫與教會投影。為榮耀神，永不加入廣告，亦無需帳號。Android 與 Windows 即將推出。">
+<link rel="canonical" href="https://wolfmetrum.aegisulf.com/lychnword/">
+<link rel="alternate" hreflang="zh-Hant" href="https://wolfmetrum.aegisulf.com/lychnword/">
+<link rel="alternate" hreflang="en" href="https://wolfmetrum.aegisulf.com/lychnword/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="話語之燈 LychnWord｜離線聖經">
+<meta property="og:description" content="話語之燈是離線的聖經閱讀 App：輸入出處即達經文，版面如紙本，並有朗讀、讀經計畫與教會投影。為榮耀神，永不加入廣告，亦無需帳號。Android 與 Windows 即將推出。">
+<meta property="og:url" content="https://wolfmetrum.aegisulf.com/lychnword/">
+<meta property="og:image" content="https://wolfmetrum.aegisulf.com/lychnword/img/og-zh-tw.png">
+<meta name="theme-color" content="#f5efe3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15110c" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/lychnword/img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/lychnword/img/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/lychnword/img/icon-192.png">
+<link rel="stylesheet" href="/lychnword/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="landing">
+<div class="halo" aria-hidden="true"></div>
+<header class="top">
+  <a class="brand" href="/lychnword/"><svg class="lamp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29c0-4.4 6.5-6.8 15-6.8 6 0 10.3 1 13.2 1.6l5.3-.6-3.4 4.6C37 33.8 31.6 37 24 37c-8.5 0-15-3.4-15-8z"/><path d="M21.5 25.6c1.4-.9 3.6-.9 5 0"/><path d="M9.4 27.6C6 27 4.6 25 5.8 23.2"/><path class="fire" d="M42.4 20.6c-2.6-2.2-2.8-5.4.1-9.6 2.9 4.2 2.7 7.4-.1 9.6z" fill="currentColor" stroke="none"/></svg><span>話語之燈</span></a>
+  <nav><a href="/lychnword/privacy/">隱私權政策</a><a href="/lychnword/en/" lang="en" hreflang="en">English</a></nav>
+</header>
+
+<main>
+  <section class="hero section">
+    <div class="hero-text">
+      <img class="icon" src="/lychnword/img/icon-192.png" width="96" height="96" alt="">
+      <h1>話語之燈<small>LychnWord</small></h1>
+      <blockquote class="verse"><p>你的話是我腳前的燈，是我路上的光。</p><cite>詩篇 119:105</cite></blockquote>
+      <p class="lead">離線的聖經閱讀 App。輸入出處，即達經文；版面如燈下展讀的紙本。不連網路、沒有帳號，也能完整使用。</p>
+      <div class="stores">
+        <span class="store"><small>即將推出</small>Google Play</span>
+        <span class="store"><small>即將推出</small>Microsoft Store</span>
+      </div>
+      <ul class="pills"><li>Android 與 Windows</li><li>離線可用</li><li>繁體中文．English</li></ul>
+    </div>
+    <figure class="hero-art reveal">
+      <img class="phone" src="/lychnword/img/zh-tw/read.webp" width="540" height="1169" alt="手機上的約翰福音第一章，段落排版、米色紙張">
+    </figure>
+  </section>
+
+  <section class="jump-sec section" id="jump">
+    <div class="intro-col reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>尋經</p>
+      <h2>輸入出處，即達經文</h2>
+      <p class="intro">鍵入「約3:16」或「詩23」，數下即至；剛到達的經節，如被燈火照亮。請在右方試試。</p>
+      <ul class="ticks"><li>中英文書卷名稱與縮寫皆可辨識</li><li>書卷與章的目錄、最近讀過的位置</li><li>全文搜尋；輸入的是出處時，直接前往</li></ul>
+    </div>
+    <div class="reader reveal" id="reader" data-paper="auto">
+      <form class="jump" id="jump-form" role="search">
+        <svg class="lamp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29c0-4.4 6.5-6.8 15-6.8 6 0 10.3 1 13.2 1.6l5.3-.6-3.4 4.6C37 33.8 31.6 37 24 37c-8.5 0-15-3.4-15-8z"/><path d="M21.5 25.6c1.4-.9 3.6-.9 5 0"/><path d="M9.4 27.6C6 27 4.6 25 5.8 23.2"/><path class="fire" d="M42.4 20.6c-2.6-2.2-2.8-5.4.1-9.6 2.9 4.2 2.7 7.4-.1 9.6z" fill="currentColor" stroke="none"/></svg>
+        <input id="jump-input" type="text" autocomplete="off" spellcheck="false" placeholder="約 3:16" aria-label="書卷或出處">
+        <button type="submit">前往</button>
+      </form>
+      <div class="chips" role="list"><button type="button" role="listitem">約 3:16</button><button type="button" role="listitem">詩 23</button><button type="button" role="listitem">羅 8:28</button><button type="button" role="listitem">林前 13:4-7</button><button type="button" role="listitem">詩 119:105</button><button type="button" role="listitem">太 5:3</button></div>
+      <div class="page" id="page" tabindex="0" aria-live="polite">
+        <div class="ch-head" id="ch-head"><div class="book">約翰福音</div><div class="orn"><i></i><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><i></i></div><div class="chap">第 3 章</div></div>
+        <ol class="verses" id="verses"><li data-v="1"><span class="n">1</span>有一個法利賽人，名叫尼哥底母，是猶太人的官。</li><li data-v="2"><span class="n">2</span>這人夜裡來見耶穌，說：「拉比，我們知道你是由神那裡來作師傅的；因為你所行的神蹟，若沒有神同在，無人能行。」</li><li data-v="3"><span class="n">3</span>耶穌回答說：「我實實在在地告訴你，人若不重生，就不能見神的國。」</li><li data-v="4"><span class="n">4</span>尼哥底母說：「人已經老了，如何能重生呢？豈能再進母腹生出來嗎？」</li><li data-v="5"><span class="n">5</span>耶穌說：「我實實在在地告訴你，人若不是從水和聖靈生的，就不能進神的國。</li><li data-v="6"><span class="n">6</span>從肉身生的就是肉身；從靈生的就是靈。</li><li data-v="7"><span class="n">7</span>我說：『你們必須重生』，你不要以為希奇。</li><li data-v="8"><span class="n">8</span>風隨著意思吹，你聽見風的響聲，卻不曉得從哪裡來，往哪裡去；凡從聖靈生的，也是如此。」</li><li data-v="9"><span class="n">9</span>尼哥底母問他說：「怎能有這事呢？」</li><li data-v="10"><span class="n">10</span>耶穌回答說：「你是以色列人的先生，還不明白這事嗎？</li><li data-v="11"><span class="n">11</span>我實實在在地告訴你，我們所說的是我們知道的；我們所見證的是我們見過的；你們卻不領受我們的見證。</li><li data-v="12"><span class="n">12</span>我對你們說地上的事，你們尚且不信，若說天上的事，如何能信呢？</li><li data-v="13"><span class="n">13</span>除了從天降下、仍舊在天的人子，沒有人升過天。</li><li data-v="14"><span class="n">14</span>摩西在曠野怎樣舉蛇，人子也必照樣被舉起來，</li><li data-v="15"><span class="n">15</span>叫一切信他的都得永生（或譯：叫一切信的人在他裡面得永生）。</li><li data-v="16" class="lit"><span class="n">16</span>「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不致滅亡，反得永生。</li><li data-v="17"><span class="n">17</span>因為神差他的兒子降世，不是要定世人的罪（或譯：審判世人；下同），乃是要叫世人因他得救。</li><li data-v="18"><span class="n">18</span>信他的人，不被定罪；不信的人，罪已經定了，因為他不信神獨生子的名。</li><li data-v="19"><span class="n">19</span>光來到世間，世人因自己的行為是惡的，不愛光，倒愛黑暗，定他們的罪就是在此。</li><li data-v="20"><span class="n">20</span>凡作惡的便恨光，並不來就光，恐怕他的行為受責備。</li><li data-v="21"><span class="n">21</span>但行真理的必來就光，要顯明他所行的是靠神而行。」</li><li data-v="22"><span class="n">22</span>這事以後，耶穌和門徒到了猶太地，在那裡居住，施洗。</li><li data-v="23"><span class="n">23</span>約翰在靠近撒冷的哀嫩也施洗；因為那裡水多，眾人都去受洗。</li><li data-v="24"><span class="n">24</span>（那時約翰還沒有下在監裡。）</li><li data-v="25"><span class="n">25</span>約翰的門徒和一個猶太人辯論潔淨的禮，</li><li data-v="26"><span class="n">26</span>就來見約翰，說：「拉比，從前同你在約旦河外、你所見證的那位，現在施洗，眾人都往他那裡去了。」</li><li data-v="27"><span class="n">27</span>約翰說：「若不是從天上賜的，人就不能得甚麼。</li><li data-v="28"><span class="n">28</span>我曾說：『我不是基督，是奉差遣在他前面的』，你們自己可以給我作見證。</li><li data-v="29"><span class="n">29</span>娶新婦的就是新郎；新郎的朋友站著，聽見新郎的聲音就甚喜樂。故此，我這喜樂滿足了。</li><li data-v="30"><span class="n">30</span>他必興旺，我必衰微。」</li><li data-v="31"><span class="n">31</span>「從天上來的是在萬有之上；從地上來的是屬乎地，他所說的也是屬乎地。從天上來的是在萬有之上。</li><li data-v="32"><span class="n">32</span>他將所見所聞的見證出來，只是沒有人領受他的見證。</li><li data-v="33"><span class="n">33</span>那領受他見證的，就印上印，證明神是真的。</li><li data-v="34"><span class="n">34</span>神所差來的就說神的話，因為神賜聖靈給他是沒有限量的。</li><li data-v="35"><span class="n">35</span>父愛子，已將萬有交在他手裡。</li><li data-v="36"><span class="n">36</span>信子的人有永生；不信子的人得不著永生（原文是不得見永生），神的震怒常在他身上。」</li></ol>
+      </div>
+      <p class="note" id="note" role="status"></p>
+      <div class="papers" role="group" aria-label="紙張">
+        <span>紙張</span>
+        <button type="button" data-p="white" aria-label="白紙"></button>
+        <button type="button" data-p="sepia" aria-label="米色"></button>
+        <button type="button" data-p="dark" aria-label="深色"></button>
+        <button type="button" data-p="black" aria-label="純黑"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="read-sec section">
+    <div class="intro-col reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>展讀</p>
+      <h2>如紙本，宜久讀</h2>
+      <p class="intro">四種紙張、四套配色；字級、行距、明體或黑體，皆可調整。</p>
+      <ul class="ticks"><li>段落或一節一行，依您的習慣</li><li>段落標題與六十六卷的書卷介紹</li><li>Windows 寬視窗翻頁時，攤開兩頁如印刷本</li><li>字級可放大至 40，系統字級放大亦照常排版</li></ul>
+    </div>
+    <figure class="spread reveal">
+      <img src="/lychnword/img/zh-tw/spread.webp" width="1440" height="860" alt="Windows 上攤開兩頁的約翰福音第一章，深色紙張" loading="lazy">
+      <figcaption>Windows：翻頁模式，攤開兩頁</figcaption>
+    </figure>
+  </section>
+
+  <section class="duo section">
+    <div class="aloud reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>聆聽</p>
+      <h2>逐節誦讀，燈隨字行</h2>
+      <p class="intro">以裝置內建的語音逐節朗讀；正在誦讀的經節亮起，畫面隨之捲動。</p>
+      <ol class="verses aloud-list" id="aloud" aria-hidden="true"><li data-v="1" class="lit"><span class="n">1</span>（大衛的詩。）耶和華是我的牧者，我必不致缺乏。</li><li data-v="2"><span class="n">2</span>他使我躺臥在青草地上，領我在可安歇的水邊。</li><li data-v="3"><span class="n">3</span>他使我的靈魂甦醒，為自己的名引導我走義路。</li><li data-v="4"><span class="n">4</span>我雖然行過死蔭的幽谷，也不怕遭害，因為你與我同在；你的杖，你的竿，都安慰我。</li></ol>
+      <ul class="ticks"><li>選擇聲音與速度</li><li>定時停止，便於睡前聆聽</li><li>快速鍵：播放、暫停、上下一節</li></ul>
+    </div>
+    <div class="plans reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>讀經</p>
+      <h2>按日讀經，七日燈火</h2>
+      <p class="intro">一年讀完聖經、九十天讀完新約、M'Cheyne 讀經表，亦可自訂。</p>
+      <div class="week" aria-hidden="true">
+        <span class="on"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>日</b></span><span class="on"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>一</b></span><span class="on"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>二</b></span><span class="now"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>三</b></span><span><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>四</b></span><span><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>五</b></span><span><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg><b>六</b></span>
+      </div>
+      <ul class="ticks"><li>自訂計畫：選擇書卷、天數或結束日期、每週讀哪幾天</li><li>貼上教會的讀經進度表，依其日期讀經</li><li>每讀完一日，本週的火光便點亮一朵</li><li>每日經文</li></ul>
+    </div>
+  </section>
+
+  <section class="study section">
+    <div class="reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>研讀</p>
+      <h2>畫線、筆記、串珠</h2>
+      <p class="intro">選取經節，即可加入書籤、以五色畫線、寫下筆記。</p>
+    </div>
+    <ul class="cards reveal"><li><b>書籤與筆記</b><span>五色畫線；一則筆記可涵蓋數節。</span></li><li><b>相關經文</b><span>每一節的交叉參照，一點即達。</span></li><li><b>原文編號</b><span>對照希伯來文、希臘文的原文編號與字典。</span></li><li><b>十三個譯本</b><span>繁簡中文、英、西、法、德、俄、越，亦可兩本並排對照。</span></li><li><b>全文搜尋</b><span>整本聖經即時搜尋，離線亦然。</span></li><li><b>人物與地圖</b><span>經文中的人物、家譜與地方，並有聖經中的行程路線。</span></li><li><b>主題經文</b><span>依心情、場合與節日選讀。</span></li><li><b>複製與分享</b><span>附上出處，可貼入週報，或製成圖片分享。</span></li><li><b>雲端備份（選用）</b><span>登入後，書籤、筆記與讀經計畫可備份到您自己的 Google 雲端硬碟或 OneDrive。</span></li></ul>
+  </section>
+
+  <section class="proj-sec section">
+    <div class="intro-col reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>聚會</p>
+      <h2>主日投影，經文上屏</h2>
+      <p class="intro">在 Windows 按 F5，經文即全螢幕投影。接上投影機時，筆電上是控制台，投影機上只有經文。</p>
+      <ul class="ticks"><li>從週報貼上崇拜程序，自動辨識每段經文</li><li>直接按數字換節，Ctrl+G 輸入出處</li><li>六組配色與出處位置，對比不足時提醒</li><li>黑幕、白幕</li></ul>
+    </div>
+    <div class="proj reveal">
+      <div class="screen" id="screen" tabindex="0" role="button" aria-label="下一節">
+        <p class="text" id="proj-text">（大衛的詩。）耶和華是我的牧者，我必不致缺乏。</p>
+        <p class="ref" id="proj-ref">詩篇 23:1</p>
+      </div>
+      <div class="proj-ctl">
+        <button type="button" id="proj-prev">‹ 上一節</button>
+        <span>點選畫面，或按 ← →</span>
+        <button type="button" id="proj-next">下一節 ›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="glory section">
+    <div class="glory-in reveal">
+      <svg class="lamp" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 29c0-4.4 6.5-6.8 15-6.8 6 0 10.3 1 13.2 1.6l5.3-.6-3.4 4.6C37 33.8 31.6 37 24 37c-8.5 0-15-3.4-15-8z"/><path d="M21.5 25.6c1.4-.9 3.6-.9 5 0"/><path d="M9.4 27.6C6 27 4.6 25 5.8 23.2"/><path class="fire" d="M42.4 20.6c-2.6-2.2-2.8-5.4.1-9.6 2.9 4.2 2.7 7.4-.1 9.6z" fill="currentColor" stroke="none"/></svg>
+      <h2>唯願榮耀歸於神</h2>
+      <blockquote class="verse"><p>所以，你們或吃或喝，無論做甚麼，都要為榮耀神而行。</p><cite>哥林多前書 10:31</cite></blockquote>
+      <p class="intro">這盞燈為榮耀神而點。您的書籤、畫線與筆記，只存在您自己的裝置上；若您願意，也可備份到您自己的 Google 雲端硬碟或 OneDrive。</p>
+      <ul class="vows"><li>為榮耀神，永不加入廣告</li><li>不追蹤、不分析您的閱讀</li><li>無需帳號，亦無訂閱與付費功能</li><li>核心功能完全離線</li></ul>
+    </div>
+  </section>
+
+  <section class="sources section">
+    <div class="reveal">
+      <p class="kicker"><svg class="flame" viewBox="0 0 14 18" aria-hidden="true"><path d="M7 1c3.6 4.6 4.4 8.3 2.6 11.6C8.8 14 7.9 15 7 16c-.9-1-1.8-2-2.6-3.4C2.6 9.3 3.4 5.6 7 1z" fill="currentColor"/></svg>譯本</p>
+      <h2>譯本與資料來源</h2>
+    </div>
+    <ul class="cards src reveal"><li><b>FHL和合本</b><span>信望愛以 1919 年和合本為底本的數位文本，依 GNU 自由文件授權條款（FDL）使用。</span></li><li><b>Berean Standard Bible</b><span>英文譯本，2023 年起為公共領域；段落與段落標題亦依 BSB 編排。</span></li><li><b>相關經文</b><span>OpenBible.info 的交叉參照資料（CC BY）。</span></li><li><b>原文字典</b><span>信望愛原文字典（GNU FDL）。</span></li></ul>
+  </section>
+
+  <section class="cta section">
+    <div class="reveal">
+      <img class="icon" src="/lychnword/img/icon-192.png" width="88" height="88" alt="">
+      <h2>即將推出</h2>
+      <p class="intro">Android 與 Windows 版正預備上架。</p>
+      <div class="stores">
+        <span class="store"><small>即將推出</small>Google Play</span>
+        <span class="store"><small>即將推出</small>Microsoft Store</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>話語之燈 · Aegisulf</span>
+  <span class="credit">本頁經文取自 FHL和合本（GNU FDL）</span>
+  <span><a href="/lychnword/privacy/">隱私權政策</a> · <a href="https://wolfmetrum.aegisulf.com/">狼的格律</a> · <a href="/lychnword/en/" lang="en" hreflang="en">English</a></span>
+</footer>
+
+<script id="demo-data" type="application/json">{"chapters": {"1001": ["起初，神創造天地。", "地是空虛混沌，淵面黑暗；神的靈運行在水面上。", "神說：「要有光」，就有了光。", "神看光是好的，就把光暗分開了。", "神稱光為「晝」，稱暗為「夜」。有晚上，有早晨，這是頭一日。", "神說：「諸水之間要有空氣，將水分為上下。」", "神就造出空氣，將空氣以下的水、空氣以上的水分開了。事就這樣成了。", "神稱空氣為「天」。有晚上，有早晨，是第二日。", "神說：「天下的水要聚在一處，使旱地露出來。」事就這樣成了。", "神稱旱地為「地」，稱水的聚處為「海」。神看著是好的。", "神說：「地要發生青草和結種子的菜蔬，並結果子的樹木，各從其類，果子都包著核。」事就這樣成了。", "於是地發生了青草和結種子的菜蔬，各從其類；並結果子的樹木，各從其類；果子都包著核。神看著是好的。", "有晚上，有早晨，是第三日。", "神說：「天上要有光體，可以分晝夜，作記號，定節令、日子、年歲，", "並要發光在天空，普照在地上。」事就這樣成了。", "於是神造了兩個大光，大的管晝，小的管夜，又造眾星，", "就把這些光擺列在天空，普照在地上，", "管理晝夜，分別明暗。神看著是好的。", "有晚上，有早晨，是第四日。", "神說：「水要多多滋生有生命的物；要有雀鳥飛在地面以上，天空之中。」", "神就造出大魚和水中所滋生各樣有生命的動物，各從其類；又造出各樣飛鳥，各從其類。神看著是好的。", "神就賜福給這一切，說：「滋生繁多，充滿海中的水；雀鳥也要多生在地上。」", "有晚上，有早晨，是第五日。", "神說：「地要生出活物來，各從其類；牲畜、昆蟲、野獸，各從其類。」事就這樣成了。", "於是神造出野獸，各從其類；牲畜，各從其類；地上一切昆蟲，各從其類。神看著是好的。", "神說：「我們要照著我們的形像、按著我們的樣式造人，使他們管理海裡的魚、空中的鳥、地上的牲畜，和全地，並地上所爬的一切昆蟲。」", "神就照著自己的形像造人，乃是照著他的形像造男造女。", "神就賜福給他們，又對他們說：「要生養眾多，遍滿地面，治理這地，也要管理海裡的魚、空中的鳥，和地上各樣行動的活物。」", "神說：「看哪，我將遍地上一切結種子的菜蔬和一切樹上所結有核的果子全賜給你們作食物。", "至於地上的走獸和空中的飛鳥，並各樣爬在地上有生命的物，我將青草賜給牠們作食物。」事就這樣成了。", "神看著一切所造的都甚好。有晚上，有早晨，是第六日。"], "19023": ["（大衛的詩。）耶和華是我的牧者，我必不致缺乏。", "他使我躺臥在青草地上，領我在可安歇的水邊。", "他使我的靈魂甦醒，為自己的名引導我走義路。", "我雖然行過死蔭的幽谷，也不怕遭害，因為你與我同在；你的杖，你的竿，都安慰我。", "在我敵人面前，你為我擺設筵席；你用油膏了我的頭，使我的福杯滿溢。", "我一生一世必有恩惠慈愛隨著我；我且要住在耶和華的殿中，直到永遠。"], "19119": ["行為完全、遵行耶和華律法的，這人便為有福！", "遵守他的法度、一心尋求他的，這人便為有福！", "這人不做非義的事，但遵行他的道。", "耶和華啊，你曾將你的訓詞吩咐我們，為要我們殷勤遵守。", "但願我行事堅定，得以遵守你的律例。", "我看重你的一切命令，就不至於羞愧。", "我學了你公義的判語，就要以正直的心稱謝你。", "我必守你的律例；求你總不要丟棄我！", "少年人用甚麼潔淨他的行為呢？是要遵行你的話！", "我一心尋求了你；求你不要叫我偏離你的命令。", "我將你的話藏在心裡，免得我得罪你。", "耶和華啊，你是應當稱頌的！求你將你的律例教訓我！", "我用嘴唇傳揚你口中的一切典章。", "我喜悅你的法度，如同喜悅一切的財物。", "我要默想你的訓詞，看重你的道路。", "我要在你的律例中自樂；我不忘記你的話。", "求你用厚恩待你的僕人，使我存活，我就遵守你的話。", "求你開我的眼睛，使我看出你律法中的奇妙。", "我是在地上作寄居的；求你不要向我隱瞞你的命令！", "我時常切慕你的典章，甚至心碎。", "受咒詛、偏離你命令的驕傲人，你已經責備他們。", "求你除掉我所受的羞辱和藐視，因我遵守你的法度。", "雖有首領坐著妄論我，你僕人卻思想你的律例。", "你的法度是我所喜樂的，是我的謀士。", "我的性命幾乎歸於塵土；求你照你的話將我救活！", "我述說我所行的，你應允了我；求你將你的律例教訓我！", "求你使我明白你的訓詞，我就思想你的奇事。", "我的心因愁苦而消化；求你照你的話使我堅立！", "求你使我離開奸詐的道，開恩將你的律法賜給我！", "我揀選了忠信的道，將你的典章擺在我面前。", "我持守你的法度；耶和華啊，求你不要叫我羞愧！", "你開廣我心的時候，我就往你命令的道上直奔。", "耶和華啊，求你將你的律例指教我，我必遵守到底！", "求你賜我悟性，我便遵守你的律法，且要一心遵守。", "求你叫我遵行你的命令，因為這是我所喜樂的。", "求你使我的心趨向你的法度，不趨向非義之財。", "求你叫我轉眼不看虛假，又叫我在你的道中生活。", "你向敬畏你的人所應許的話，求你向僕人堅定！", "求你使我所怕的羞辱遠離我，因你的典章本為美。", "我羨慕你的訓詞；求你使我在你的公義上生活！", "耶和華啊，願你照你的話，使你的慈愛，就是你的救恩，臨到我身上，", "我就有話回答那羞辱我的，因我倚靠你的話。", "求你叫真理的話總不離開我口，因我仰望你的典章。", "我要常守你的律法，直到永永遠遠。", "我要自由而行（或譯：我要行在寬闊之地），因我素來考究你的訓詞。", "我也要在君王面前論說你的法度，並不至於羞愧。", "我要在你的命令中自樂；這命令素來是我所愛的。", "我又要遵行（原文是舉手）你的命令，這命令素來是我所愛的；我也要思想你的律例。", "求你記念向你僕人所應許的話，叫我有盼望。", "這話將我救活了；我在患難中，因此得安慰。", "驕傲的人甚侮慢我，我卻未曾偏離你的律法。", "耶和華啊，我記念你從古以來的典章，就得了安慰。", "我見惡人離棄你的律法，就怒氣發作，猶如火燒。", "我在世寄居，素來以你的律例為詩歌。", "耶和華啊，我夜間記念你的名，遵守你的律法。", "我所以如此，是因我守你的訓詞。", "耶和華是我的福分；我曾說，我要遵守你的言語。", "我一心求過你的恩；願你照你的話憐憫我！", "我思想我所行的道，就轉步歸向你的法度。", "我急忙遵守你的命令，並不遲延。", "惡人的繩索纏繞我，我卻沒有忘記你的律法。", "我因你公義的典章，半夜必起來稱謝你。", "凡敬畏你、守你訓詞的人，我都與他作伴。", "耶和華啊，你的慈愛遍滿大地；求你將你的律例教訓我！", "耶和華啊，你向來是照你的話善待僕人。", "求你將精明和知識賜給我，因我信了你的命令。", "我未受苦以先走迷了路，現在卻遵守你的話。", "你本為善，所行的也善；求你將你的律例教訓我！", "驕傲人編造謊言攻擊我，我卻要一心守你的訓詞。", "他們心蒙脂油，我卻喜愛你的律法。", "我受苦是與我有益，為要使我學習你的律例。", "你口中的訓言（或譯：律法）與我有益，勝於千萬的金銀。", "你的手製造我，建立我；求你賜我悟性，可以學習你的命令！", "敬畏你的人見我就要歡喜，因我仰望你的話。", "耶和華啊，我知道你的判語是公義的；你使我受苦是以誠實待我。", "求你照著應許僕人的話，以慈愛安慰我。", "願你的慈悲臨到我，使我存活，因你的律法是我所喜愛的。", "願驕傲人蒙羞，因為他們無理地傾覆我；但我要思想你的訓詞。", "願敬畏你的人歸向我，他們就知道你的法度。", "願我的心在你的律例上完全，使我不致蒙羞。", "我心渴想你的救恩，仰望你的應許。", "我因盼望你的應許眼睛失明，說：你何時安慰我？", "我好像煙薰的皮袋，卻不忘記你的律例。", "你僕人的年日有多少呢？你幾時向逼迫我的人施行審判呢？", "不從你律法的驕傲人為我掘了坑。", "你的命令盡都誠實；他們無理地逼迫我，求你幫助我！", "他們幾乎把我從世上滅絕，但我沒有離棄你的訓詞。", "求你照你的慈愛將我救活，我就遵守你口中的法度。", "耶和華啊，你的話安定在天，直到永遠。", "你的誠實存到萬代；你堅定了地，地就長存。", "天地照你的安排存到今日；萬物都是你的僕役。", "我若不是喜愛你的律法，早就在苦難中滅絕了！", "我永不忘記你的訓詞，因你用這訓詞將我救活了。", "我是屬你的，求你救我，因我尋求了你的訓詞。", "惡人等待我，要滅絕我，我卻要揣摩你的法度。", "我看萬事盡都有限，惟有你的命令極其寬廣。", "我何等愛慕你的律法，終日不住地思想。", "你的命令常存在我心裡，使我比仇敵有智慧。", "我比我的師傅更通達，因我思想你的法度。", "我比年老的更明白，因我守了你的訓詞。", "我禁止我腳走一切的邪路，為要遵守你的話。", "我沒有偏離你的典章，因為你教訓了我。", "你的言語在我上膛何等甘美，在我口中比蜜更甜！", "我藉著你的訓詞得以明白，所以我恨一切的假道。", "你的話是我腳前的燈，是我路上的光。", "你公義的典章，我曾起誓遵守，我必按誓而行。", "我甚是受苦；耶和華啊，求你照你的話將我救活！", "耶和華啊，求你悅納我口中的讚美為供物，又將你的典章教訓我！", "我的性命常在危險之中，我卻不忘記你的律法。", "惡人為我設下網羅，我卻沒有偏離你的訓詞。", "我以你的法度為永遠的產業，因這是我心中所喜愛的。", "我的心專向你的律例，永遠遵行，一直到底。", "心懷二意的人為我所恨；但你的律法為我所愛。", "你是我藏身之處，又是我的盾牌；我甚仰望你的話語。", "作惡的人哪，你們離開我吧！我好遵守我神的命令。", "求你照你的話扶持我，使我存活，也不叫我因失望而害羞。", "求你扶持我，我便得救，時常看重你的律例。", "凡偏離你律例的人，你都輕棄他們，因為他們的詭詐必歸虛空。", "凡地上的惡人，你除掉他，好像除掉渣滓；因此我愛你的法度。", "我因懼怕你，肉就發抖；我也怕你的判語。", "我行過公平和公義，求你不要撇下我給欺壓我的人！", "求你為僕人作保，使我得好處，不容驕傲人欺壓我！", "我因盼望你的救恩和你公義的話眼睛失明。", "求你照你的慈愛待僕人，將你的律例教訓我。", "我是你的僕人，求你賜我悟性，使我得知你的法度。", "這是耶和華降罰的時候，因人廢了你的律法。", "所以，我愛你的命令勝於金子，更勝於精金。", "你一切的訓詞，在萬事上我都以為正直；我卻恨惡一切假道。", "你的法度奇妙，所以我一心謹守。", "你的言語一解開就發出亮光，使愚人通達。", "我張口而氣喘，因我切慕你的命令。", "求你轉向我，憐憫我，好像你素常待那些愛你名的人。", "求你用你的話使我腳步穩當，不許甚麼罪孽轄制我。", "求你救我脫離人的欺壓，我要遵守你的訓詞。", "求你用臉光照僕人，又將你的律例教訓我。", "我的眼淚下流成河，因為他們不守你的律法。", "耶和華啊，你是公義的；你的判語也是正直的！", "你所命定的法度是憑公義和至誠。", "我心焦急，如同火燒，因我敵人忘記你的言語。", "你的話極其精煉，所以你的僕人喜愛。", "我微小，被人藐視，卻不忘記你的訓詞。", "你的公義永遠長存；你的律法盡都真實。", "我遭遇患難愁苦，你的命令卻是我所喜愛的。", "你的法度永遠是公義的；求你賜我悟性，我就活了。", "耶和華啊，我一心呼籲你；求你應允我，我必謹守你的律例！", "我向你呼籲，求你救我！我要遵守你的法度。", "我趁天未亮呼求；我仰望了你的言語。", "我趁夜更未換將眼睜開，為要思想你的話語。", "求你照你的慈愛聽我的聲音；耶和華啊，求你照你的典章將我救活！", "追求奸惡的人臨近了；他們遠離你的律法。", "耶和華啊，你與我相近；你一切的命令盡都真實！", "我因學你的法度，久已知道是你永遠立定的。", "求你看顧我的苦難，搭救我，因我不忘記你的律法。", "求你為我辨屈，救贖我，照你的話將我救活。", "救恩遠離惡人，因為他們不尋求你的律例。", "耶和華啊，你的慈悲本為大；求你照你的典章將我救活。", "逼迫我的，抵擋我的，很多，我卻沒有偏離你的法度。", "我看見奸惡的人就甚憎惡，因為他們不遵守你的話。", "你看我怎樣愛你的訓詞！耶和華啊，求你照你的慈愛將我救活！", "你話的總綱是真實；你一切公義的典章是永遠長存。", "首領無故地逼迫我，但我的心畏懼你的言語。", "我喜愛你的話，好像人得了許多擄物。", "謊話是我所恨惡所憎嫌的；惟你的律法是我所愛的。", "我因你公義的典章一天七次讚美你。", "愛你律法的人有大平安，甚麼都不能使他們絆腳。", "耶和華啊，我仰望了你的救恩，遵行了你的命令。", "我心裡守了你的法度；這法度我甚喜愛。", "我遵守了你的訓詞和法度，因我一切所行的都在你面前。", "耶和華啊，願我的呼籲達到你面前，照你的話賜我悟性。", "願我的懇求達到你面前，照你的話搭救我。", "願我的嘴發出讚美的話，因為你將律例教訓我。", "願我的舌頭歌唱你的話，因你一切的命令盡都公義。", "願你用手幫助我，因我揀選了你的訓詞。", "耶和華啊，我切慕你的救恩！你的律法也是我所喜愛的。", "願我的性命存活，得以讚美你！願你的典章幫助我！", "我如亡羊走迷了路，求你尋找僕人，因我不忘記你的命令。"], "40005": ["耶穌看見這許多的人，就上了山，既已坐下，門徒到他跟前來，", "他就開口教訓他們，說：", "虛心的人有福了！因為天國是他們的。", "哀慟的人有福了！因為他們必得安慰。", "溫柔的人有福了！因為他們必承受地土。", "飢渴慕義的人有福了！因為他們必得飽足。", "憐恤人的人有福了！因為他們必蒙憐恤。", "清心的人有福了！因為他們必得見神。", "使人和睦的人有福了！因為他們必稱為神的兒子。", "為義受逼迫的人有福了！因為天國是他們的。", "「人若因我辱罵你們，逼迫你們，捏造各樣壞話毀謗你們，你們就有福了！", "應當歡喜快樂，因為你們在天上的賞賜是大的。在你們以前的先知，人也是這樣逼迫他們。」", "「你們是世上的鹽。鹽若失了味，怎能叫它再鹹呢？以後無用，不過丟在外面，被人踐踏了。", "你們是世上的光。城造在山上是不能隱藏的。", "人點燈，不放在斗底下，是放在燈臺上，就照亮一家的人。", "你們的光也當這樣照在人前，叫他們看見你們的好行為，便將榮耀歸給你們在天上的父。」", "「莫想我來要廢掉律法和先知。我來不是要廢掉，乃是要成全。", "我實在告訴你們，就是到天地都廢去了，律法的一點一畫也不能廢去，都要成全。", "所以，無論何人廢掉這誡命中最小的一條，又教訓人這樣做，他在天國要稱為最小的。但無論何人遵行這誡命，又教訓人遵行，他在天國要稱為大的。", "我告訴你們，你們的義若不勝於文士和法利賽人的義，斷不能進天國。」", "「你們聽見有吩咐古人的話，說：『不可殺人』；又說：『凡殺人的難免受審判。』", "只是我告訴你們，凡（有古卷在凡字下加：無緣無故地）向弟兄動怒的，難免受審判；凡罵弟兄是拉加的，難免公會的審斷；凡罵弟兄是魔利的，難免地獄的火。", "所以，你在祭壇上獻禮物的時候，若想起弟兄向你懷怨，", "就把禮物留在壇前，先去同弟兄和好，然後來獻禮物。", "你同告你的對頭還在路上，就趕緊與他和息，恐怕他把你送給審判官，審判官交付衙役，你就下在監裡了。", "我實在告訴你，若有一文錢沒有還清，你斷不能從那裡出來。」", "「你們聽見有話說：『不可姦淫。』", "只是我告訴你們，凡看見婦女就動淫念的，這人心裡已經與她犯姦淫了。", "若是你的右眼叫你跌倒，就剜出來丟掉，寧可失去百體中的一體，不叫全身丟在地獄裡。", "若是右手叫你跌倒，就砍下來丟掉，寧可失去百體中的一體，不叫全身下入地獄。」", "「又有話說：『人若休妻，就當給她休書。』", "只是我告訴你們，凡休妻的，若不是為淫亂的緣故，就是叫她作淫婦了；人若娶這被休的婦人，也是犯姦淫了。」", "「你們又聽見有吩咐古人的話，說：『不可背誓，所起的誓總要向主謹守。』", "只是我告訴你們，甚麼誓都不可起。不可指著天起誓，因為天是神的座位；", "不可指著地起誓，因為地是他的腳凳；也不可指著耶路撒冷起誓，因為耶路撒冷是大君的京城；", "又不可指著你的頭起誓，因為你不能使一根頭髮變黑變白了。", "你們的話，是，就說是；不是，就說不是；若再多說，就是出於那惡者（或譯：就是從惡裡出來的）。」", "「你們聽見有話說：『以眼還眼，以牙還牙。』", "只是我告訴你們，不要與惡人作對。有人打你的右臉，連左臉也轉過來由他打；", "有人想要告你，要拿你的裡衣，連外衣也由他拿去；", "有人強逼你走一里路，你就同他走二里；", "有求你的，就給他；有向你借貸的，不可推辭。」", "「你們聽見有話說：『當愛你的鄰舍，恨你的仇敵。』", "只是我告訴你們，要愛你們的仇敵，為那逼迫你們的禱告。", "這樣就可以作你們天父的兒子；因為他叫日頭照好人，也照歹人；降雨給義人，也給不義的人。", "你們若單愛那愛你們的人，有甚麼賞賜呢？就是稅吏不也是這樣行嗎？", "你們若單請你弟兄的安，比人有甚麼長處呢？就是外邦人不也是這樣行嗎？", "所以，你們要完全，像你們的天父完全一樣。」"], "43003": ["有一個法利賽人，名叫尼哥底母，是猶太人的官。", "這人夜裡來見耶穌，說：「拉比，我們知道你是由神那裡來作師傅的；因為你所行的神蹟，若沒有神同在，無人能行。」", "耶穌回答說：「我實實在在地告訴你，人若不重生，就不能見神的國。」", "尼哥底母說：「人已經老了，如何能重生呢？豈能再進母腹生出來嗎？」", "耶穌說：「我實實在在地告訴你，人若不是從水和聖靈生的，就不能進神的國。", "從肉身生的就是肉身；從靈生的就是靈。", "我說：『你們必須重生』，你不要以為希奇。", "風隨著意思吹，你聽見風的響聲，卻不曉得從哪裡來，往哪裡去；凡從聖靈生的，也是如此。」", "尼哥底母問他說：「怎能有這事呢？」", "耶穌回答說：「你是以色列人的先生，還不明白這事嗎？", "我實實在在地告訴你，我們所說的是我們知道的；我們所見證的是我們見過的；你們卻不領受我們的見證。", "我對你們說地上的事，你們尚且不信，若說天上的事，如何能信呢？", "除了從天降下、仍舊在天的人子，沒有人升過天。", "摩西在曠野怎樣舉蛇，人子也必照樣被舉起來，", "叫一切信他的都得永生（或譯：叫一切信的人在他裡面得永生）。", "「神愛世人，甚至將他的獨生子賜給他們，叫一切信他的，不致滅亡，反得永生。", "因為神差他的兒子降世，不是要定世人的罪（或譯：審判世人；下同），乃是要叫世人因他得救。", "信他的人，不被定罪；不信的人，罪已經定了，因為他不信神獨生子的名。", "光來到世間，世人因自己的行為是惡的，不愛光，倒愛黑暗，定他們的罪就是在此。", "凡作惡的便恨光，並不來就光，恐怕他的行為受責備。", "但行真理的必來就光，要顯明他所行的是靠神而行。」", "這事以後，耶穌和門徒到了猶太地，在那裡居住，施洗。", "約翰在靠近撒冷的哀嫩也施洗；因為那裡水多，眾人都去受洗。", "（那時約翰還沒有下在監裡。）", "約翰的門徒和一個猶太人辯論潔淨的禮，", "就來見約翰，說：「拉比，從前同你在約旦河外、你所見證的那位，現在施洗，眾人都往他那裡去了。」", "約翰說：「若不是從天上賜的，人就不能得甚麼。", "我曾說：『我不是基督，是奉差遣在他前面的』，你們自己可以給我作見證。", "娶新婦的就是新郎；新郎的朋友站著，聽見新郎的聲音就甚喜樂。故此，我這喜樂滿足了。", "他必興旺，我必衰微。」", "「從天上來的是在萬有之上；從地上來的是屬乎地，他所說的也是屬乎地。從天上來的是在萬有之上。", "他將所見所聞的見證出來，只是沒有人領受他的見證。", "那領受他見證的，就印上印，證明神是真的。", "神所差來的就說神的話，因為神賜聖靈給他是沒有限量的。", "父愛子，已將萬有交在他手裡。", "信子的人有永生；不信子的人得不著永生（原文是不得見永生），神的震怒常在他身上。」"], "45008": ["如今，那些在基督耶穌裡的就不定罪了。", "因為賜生命聖靈的律，在基督耶穌裡釋放了我，使我脫離罪和死的律了。", "律法既因肉體軟弱，有所不能行的，神就差遣自己的兒子，成為罪身的形狀，作了贖罪祭，在肉體中定了罪案，", "使律法的義成就在我們這不隨從肉體、只隨從聖靈的人身上。", "因為，隨從肉體的人體貼肉體的事；隨從聖靈的人體貼聖靈的事。", "體貼肉體的，就是死；體貼聖靈的，乃是生命、平安。", "原來體貼肉體的，就是與神為仇；因為不服神的律法，也是不能服，", "而且屬肉體的人不能得神的喜歡。", "如果神的靈住在你們心裡，你們就不屬肉體，乃屬聖靈了。人若沒有基督的靈，就不是屬基督的。", "基督若在你們心裡，身體就因罪而死，心靈卻因義而活。", "然而，叫耶穌從死裡復活者的靈若住在你們心裡，那叫基督耶穌從死裡復活的，也必藉著住在你們心裡的聖靈，使你們必死的身體又活過來。", "弟兄們，這樣看來，我們並不是欠肉體的債去順從肉體活著。", "你們若順從肉體活著，必要死；若靠著聖靈治死身體的惡行，必要活著。", "因為凡被神的靈引導的，都是神的兒子。", "你們所受的，不是奴僕的心，仍舊害怕；所受的，乃是兒子的心，因此我們呼叫：「阿爸！父！」", "聖靈與我們的心同證我們是神的兒女；", "既是兒女，便是後嗣，就是神的後嗣，和基督同作後嗣。如果我們和他一同受苦，也必和他一同得榮耀。", "我想，現在的苦楚若比起將來要顯於我們的榮耀就不足介意了。", "受造之物切望等候神的眾子顯出來。", "因為受造之物服在虛空之下，不是自己願意，乃是因那叫他如此的。", "但受造之物仍然指望脫離敗壞的轄制，得享（享：原文是入）神兒女自由的榮耀。", "我們知道，一切受造之物一同歎息，勞苦，直到如今。", "不但如此，就是我們這有聖靈初結果子的，也是自己心裡歎息，等候得著兒子的名分，乃是我們的身體得贖。", "我們得救是在乎盼望；只是所見的盼望不是盼望，誰還盼望他所見的呢（有古卷：人所看見的何必再盼望呢）？", "但我們若盼望那所不見的，就必忍耐等候。", "況且，我們的軟弱有聖靈幫助；我們本不曉得當怎樣禱告，只是聖靈親自用說不出來的歎息替我們禱告。", "鑒察人心的，曉得聖靈的意思，因為聖靈照著神的旨意替聖徒祈求。", "我們曉得萬事都互相效力，叫愛神的人得益處，就是按他旨意被召的人。", "因為他預先所知道的人，就預先定下效法他兒子的模樣，使他兒子在許多弟兄中作長子。", "預先所定下的人又召他們來；所召來的人又稱他們為義；所稱為義的人又叫他們得榮耀。", "既是這樣，還有甚麼說的呢？神若幫助我們，誰能敵擋我們呢？", "神既不愛惜自己的兒子，為我們眾人捨了，豈不也把萬物和他一同白白地賜給我們嗎？", "誰能控告神所揀選的人呢？有神稱他們為義了（或譯：是稱他們為義的神嗎）。", "誰能定他們的罪呢？有基督耶穌已經死了，而且從死裡復活，現今在神的右邊，也替我們祈求（有基督....或譯：是已經死了，而且從死裡復活，現今在神的右邊，也替我們祈求的基督耶穌嗎）。", "誰能使我們與基督的愛隔絕呢？難道是患難嗎？是困苦嗎？是逼迫嗎？是飢餓嗎？是赤身露體嗎？是危險嗎？是刀劍嗎？", "如經上所記：我們為你的緣故終日被殺；人看我們如將宰的羊。", "然而，靠著愛我們的主，在這一切的事上已經得勝有餘了。", "因為我深信無論是死，是生，是天使，是掌權的，是有能的，是現在的事，是將來的事，", "是高處的，是低處的，是別的受造之物，都不能叫我們與神的愛隔絕；這愛是在我們的主基督耶穌裡的。"], "46013": ["我若能說萬人的方言，並天使的話語，卻沒有愛，我就成了鳴的鑼，響的鈸一般。", "我若有先知講道之能，也明白各樣的奧祕，各樣的知識，而且有全備的信，叫我能夠移山，卻沒有愛，我就算不得甚麼。", "我若將所有的賙濟窮人，又捨己身叫人焚燒，卻沒有愛，仍然與我無益。", "愛是恆久忍耐，又有恩慈；愛是不嫉妒；愛是不自誇，不張狂，", "不做害羞的事，不求自己的益處，不輕易發怒，不計算人的惡，", "不喜歡不義，只喜歡真理；", "凡事包容，凡事相信，凡事盼望，凡事忍耐。", "愛是永不止息。先知講道之能終必歸於無有；說方言之能終必停止；知識也終必歸於無有。", "我們現在所知道的有限，先知所講的也有限，", "等那完全的來到，這有限的必歸於無有了。", "我作孩子的時候，話語像孩子，心思像孩子，意念像孩子，既成了人，就把孩子的事丟棄了。", "我們如今彷彿對著鏡子觀看，模糊不清（原文是如同猜謎），到那時就要面對面了。我如今所知道的有限，到那時就全知道，如同主知道我一樣。", "如今常存的有信，有望，有愛這三樣，其中最大的是愛。"]}, "books": {"1": ["創世記", "創", "創世"], "19": ["詩篇", "詩", "詩篇"], "40": ["馬太福音", "太", "馬太"], "43": ["約翰福音", "約", "約翰"], "45": ["羅馬書", "羅", "羅馬"], "46": ["哥林多前書", "林前", "哥前"]}, "chapter": "第 # 章", "psalm": "第 # 篇", "missing": "此處僅示範數章：創 1、詩 23、詩 119、太 5、約 3、羅 8、林前 13。App 內為全本聖經。", "psalmRef": "詩篇", "unknown": "請輸入書卷與章節，例如「羅 8:28」。", "refsep": ":"}</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('demo-data').textContent);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Fade sections in once they come into view.
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  // Book names and abbreviations, without spaces or dots, to a book number.
+  const norm = (s) => s.toLowerCase().replace(/[\s.．]/g, '');
+  const names = {};
+  for (const [book, list] of Object.entries(D.books)) for (const n of list) names[norm(n)] = +book;
+  const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+  const flame = document.querySelector('#ch-head .orn svg').outerHTML;
+
+  // "約3:16", "詩 23", "1 Cor 13:4-7", "Ps 119:105".
+  function parse(s) {
+    const m = s.trim().match(/^(\d?\s*\D+?)\s*(\d+)(?:\s*[:：]\s*(\d+)(?:\s*[-–～~]\s*(\d+))?)?$/);
+    if (!m) return null;
+    const book = names[norm(m[1])];
+    return book ? { book, ch: +m[2], v: m[3] ? +m[3] : 0, to: m[4] ? +m[4] : 0 } : null;
+  }
+
+  const page = document.getElementById('page'), head = document.getElementById('ch-head'), list = document.getElementById('verses'), note = document.getElementById('note');
+  function show(ref) {
+    const key = ref.book * 1000 + ref.ch, verses = D.chapters[key];
+    if (!verses) { note.textContent = D.missing; return; }
+    note.textContent = '';
+    const chap = (ref.book === 19 ? D.psalm : D.chapter).replace('#', ref.ch);
+    head.innerHTML = '<div class="book">' + esc(D.books[ref.book][0]) + '</div><div class="orn"><i></i>' + flame + '<i></i></div><div class="chap">' + esc(chap) + '</div>';
+    const from = Math.min(ref.v, verses.length), to = Math.max(from, Math.min(ref.to || from, verses.length));
+    list.innerHTML = verses.map((t, i) => '<li data-v="' + (i + 1) + '"' + (i + 1 >= from && i + 1 <= to && from ? ' class="lit"' : '') + '><span class="n">' + (i + 1) + '</span>' + esc(t) + '</li>').join('');
+    const target = from ? list.children[from - 1] : null;
+    page.scrollTo({ top: target ? target.offsetTop - page.clientHeight / 3 : 0, behavior: calm ? 'auto' : 'smooth' });
+  }
+  function go(s) {
+    const ref = parse(s);
+    ref ? show(ref) : (note.textContent = D.unknown);
+  }
+  const input = document.getElementById('jump-input');
+  document.getElementById('jump-form').addEventListener('submit', (e) => { e.preventDefault(); go(input.value); });
+  document.querySelectorAll('.chips button').forEach((b) => b.addEventListener('click', () => { input.value = b.textContent; go(b.textContent); }));
+  // Start with the lit verse in view, as the app does after a jump.
+  const lit = list.querySelector('.lit');
+  if (lit) page.scrollTop = lit.offsetTop - page.clientHeight / 3;
+
+  // Papers.
+  const reader = document.getElementById('reader');
+  document.querySelectorAll('.papers button').forEach((b) => b.addEventListener('click', () => {
+    reader.dataset.paper = reader.dataset.paper === b.dataset.p ? 'auto' : b.dataset.p;
+    document.querySelectorAll('.papers button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.p === reader.dataset.paper));
+  }));
+
+  // Reading aloud: the light moves on verse by verse.
+  const aloud = document.getElementById('aloud');
+  if (!calm) {
+    let n = 0;
+    setInterval(() => {
+      if (document.hidden) return;
+      n = (n + 1) % aloud.children.length;
+      [...aloud.children].forEach((li, i) => li.classList.toggle('lit', i === n));
+    }, 3200);
+  }
+
+  // Projection: Psalm 23, a verse a screen.
+  const ps = D.chapters[19023], screen = document.getElementById('screen'), ptext = document.getElementById('proj-text'), pref = document.getElementById('proj-ref');
+  let at = 0;
+  function project(step) {
+    at = (at + step + ps.length) % ps.length;
+    screen.classList.remove('on'); void screen.offsetWidth; screen.classList.add('on');
+    ptext.textContent = ps[at];
+    pref.textContent = D.psalmRef + ' 23' + D.refsep + (at + 1);
+  }
+  document.getElementById('proj-next').addEventListener('click', () => project(1));
+  document.getElementById('proj-prev').addEventListener('click', () => project(-1));
+  screen.addEventListener('click', () => project(1));
+  screen.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'Enter' || e.key === 'PageDown') { e.preventDefault(); project(1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); project(-1); }
+    else if (/^[1-6]$/.test(e.key)) { at = +e.key - 1; project(0); }
+  });
+})();
+</script>
+</body>
+</html>

@@ -50,7 +50,8 @@ export default function (eleventyConfig) {
     return filePath.endsWith('works.yml') ? loadWorks(data, [...t.seasons, ...t.uses]) : data;
   });
 
-  for (const p of ['assets', 'CNAME', 'robots.txt', 'googlef453320dbab9cf01.html']) eleventyConfig.addPassthroughCopy(p);
+  // lychnword: the finished pages of the LychnWord app, built in its own repo; not templates
+  for (const p of ['assets', 'lychnword', 'CNAME', 'robots.txt', 'googlef453320dbab9cf01.html']) eleventyConfig.addPassthroughCopy(p);
 
   // ©️ in the data carries an emoji variation selector; drop it everywhere text is shown
   eleventyConfig.addFilter('clean', (s) => String(s ?? '').replace(/️/g, ''));
